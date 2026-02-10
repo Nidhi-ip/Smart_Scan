@@ -1,0 +1,12 @@
+opencv-python
+numpy
+matplotlib
+scikit-image
+scikit-learn
+seaborn
+kagglehub
+streamlit
+Pillow
+pymongo
+
+python-dotenv
